@@ -465,6 +465,53 @@ export default function CreateGreeting() {
           </aside>
         </div>
 
+        <section className="mt-16 rounded-3xl bg-white p-7 shadow-sm sm:p-10">
+          <div className="mx-auto max-w-4xl">
+            <h2 className="text-3xl font-extrabold text-[#6d3ac7]">
+              Create Beautiful Free Online Greeting Cards with Khushi Nama
+            </h2>
+
+            <p className="mt-5 leading-8 text-[#82798b]">
+              Khushi Nama makes it easy to create personalized digital greeting cards
+              for the people you care about. Choose a beautiful design, write your
+              own heartfelt message, add a photo, and create a special surprise
+              that you can share online.
+            </p>
+
+            <h3 className="mt-8 text-xl font-bold">
+              Greeting Cards for Every Special Occasion
+            </h3>
+
+            <p className="mt-3 leading-8 text-[#82798b]">
+              Celebrate life's special moments with personalized greetings for
+              birthdays, weddings, anniversaries, Eid Mubarak, Ramadan, graduations,
+              congratulations, friendship, and many other occasions.
+            </p>
+
+            <h3 className="mt-8 text-xl font-bold">
+              How to Create Your Digital Greeting
+            </h3>
+
+            <ol className="mt-3 list-inside list-decimal space-y-3 leading-7 text-[#82798b]">
+              <li>Choose your special occasion.</li>
+              <li>Select a beautiful greeting card template.</li>
+              <li>Add the recipient's name and your personal message.</li>
+              <li>Customize your card with colors and photos.</li>
+              <li>Create a password and share your greeting privately.</li>
+            </ol>
+
+            <h3 className="mt-8 text-xl font-bold">
+              Why Choose Khushi Nama?
+            </h3>
+
+            <p className="mt-3 leading-8 text-[#82798b]">
+              Create personalized online greetings with beautiful designs,
+              custom messages, photo options, and password-protected surprises.
+              Make every celebration more memorable with Khushi Nama.
+            </p>
+          </div>
+        </section>
+
         <footer className="py-10 text-center text-sm text-[#a49aaa]">
           Made with ♥ on Khushi Nama
         </footer>
