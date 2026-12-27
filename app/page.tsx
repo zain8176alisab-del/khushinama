@@ -10,6 +10,35 @@ const occasions = [
   { icon: "🤝", title: "Friendship", description: "Send a smile to your best friend." },
 ];
 
+const steps = [
+  { number: "01", icon: "🎨", title: "Choose a Design", text: "Pick a beautiful envelope and greeting template." },
+  { number: "02", icon: "💌", title: "Make It Personal", text: "Add names, your message, photos and special touches." },
+  { number: "03", icon: "🎁", title: "Share the Surprise", text: "Create a private link and send happiness to someone." },
+];
+
+const faqs = [
+  {
+    question: "What is Khushi Nama?",
+    answer: "Khushi Nama is an online greeting card creator that helps you create personalized digital greetings for birthdays, weddings, anniversaries, Eid and other special occasions.",
+  },
+  {
+    question: "Can I create greeting cards for free?",
+    answer: "Yes. You can use Khushi Nama to create and share digital greetings without creating an account.",
+  },
+  {
+    question: "Can I add my own personal message?",
+    answer: "Yes. You can add the recipient's name, sender's name, a personal message and other available custom details to your greeting.",
+  },
+  {
+    question: "How can I share my greeting?",
+    answer: "After creating your greeting, you can share its private link with someone through WhatsApp or another messaging platform.",
+  },
+  {
+    question: "Which occasions can I celebrate?",
+    answer: "You can create greetings for birthdays, weddings, Eid, graduations, anniversaries, congratulations, new babies and friendship.",
+  },
+];
+
 export default function Home() {
   return (
     <main className="min-h-screen overflow-hidden bg-[#fffaf6] text-[#29213a]">
@@ -23,6 +52,7 @@ export default function Home() {
           <a href="/" className="transition hover:text-[#6d3ac7]">Home</a>
           <a href="#occasions" className="transition hover:text-[#6d3ac7]">Occasions</a>
           <a href="#how-it-works" className="transition hover:text-[#6d3ac7]">How It Works</a>
+          <a href="#faq" className="transition hover:text-[#6d3ac7]">FAQ</a>
         </nav>
 
         <a
@@ -41,13 +71,14 @@ export default function Home() {
           </div>
 
           <h1 className="max-w-2xl text-5xl font-extrabold leading-[1.12] tracking-tight sm:text-6xl lg:text-7xl">
-            Turn your feelings into{" "}
-            <span className="text-[#8a55d5]">beautiful surprises.</span>
+            Create Free Online Greeting Cards and{" "}
+            <span className="text-[#8a55d5]">Beautiful Surprises.</span>
           </h1>
 
           <p className="mt-7 max-w-xl text-lg leading-8 text-[#766e80]">
-            Create magical digital greetings, add your personal message, and
-            surprise the people who make your life special.
+            Create personalized digital greeting cards for birthdays, weddings,
+            anniversaries, Eid and every special occasion. Add your own message,
+            make a memorable surprise and share happiness with the people you love.
           </p>
 
           <div className="mt-9 flex flex-wrap gap-4">
@@ -113,11 +144,12 @@ export default function Home() {
               Make every moment special
             </p>
             <h2 className="mt-4 text-4xl font-extrabold tracking-tight sm:text-5xl">
-              What are we celebrating?
+              Free Digital Greeting Cards for Every Occasion
             </h2>
             <p className="mx-auto mt-5 max-w-2xl leading-7 text-[#81788b]">
-              From little surprises to life's biggest milestones, find the
-              perfect way to make someone smile.
+              Discover beautiful online greeting card ideas for life's biggest
+              milestones and everyday celebrations. Create a personal greeting
+              and make someone smile.
             </p>
           </div>
 
@@ -144,6 +176,45 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="bg-[#fffaf6] px-6 py-24 lg:px-10">
+        <div className="mx-auto max-w-5xl">
+          <div className="text-center">
+            <p className="text-sm font-bold uppercase tracking-[0.25em] text-[#9868d2]">
+              A personal touch
+            </p>
+            <h2 className="mt-4 text-4xl font-extrabold tracking-tight sm:text-5xl">
+              Make Your Own Personalized Greeting Cards Online
+            </h2>
+          </div>
+
+          <div className="mt-8 space-y-5 text-base leading-8 text-[#766e80]">
+            <p>
+              Sometimes a simple message can make someone's entire day.
+              Khushi Nama makes it easy to create digital greeting cards with
+              personal messages for the people who matter most. Whether you
+              are celebrating a birthday, sending Eid wishes, congratulating
+              a friend or remembering an anniversary, you can create a
+              meaningful surprise in just a few steps.
+            </p>
+            <p>
+              Choose your greeting, personalize it with names and your own
+              words, and share the private greeting link with your loved ones.
+              You do not need to create an account to get started. Make every
+              celebration more memorable with a thoughtful digital greeting.
+            </p>
+          </div>
+
+          <div className="mt-9 text-center">
+            <a
+              href="/create"
+              className="inline-flex rounded-full bg-[#6d3ac7] px-8 py-4 font-semibold text-white transition hover:-translate-y-1 hover:bg-[#572ba7]"
+            >
+              Create Your Personalized Greeting →
+            </a>
+          </div>
+        </div>
+      </section>
+
       <section id="how-it-works" className="px-6 py-24 lg:px-10">
         <div className="mx-auto max-w-7xl rounded-[36px] bg-[#f2eaff] px-7 py-16 sm:px-12">
           <div className="text-center">
@@ -151,16 +222,12 @@ export default function Home() {
               Simple and magical
             </p>
             <h2 className="mt-4 text-4xl font-extrabold tracking-tight">
-              Three steps to happiness
+              How to Create and Share an Online Greeting Card
             </h2>
           </div>
 
           <div className="mt-14 grid gap-10 md:grid-cols-3">
-            {[
-              { number: "01", icon: "🎨", title: "Choose a Design", text: "Pick a beautiful envelope and greeting template." },
-              { number: "02", icon: "💌", title: "Make It Personal", text: "Add names, your message, photos and special touches." },
-              { number: "03", icon: "🎁", title: "Share the Surprise", text: "Create a private link and send happiness to someone." },
-            ].map((step) => (
+            {steps.map((step) => (
               <div key={step.number} className="text-center">
                 <div className="mx-auto flex h-20 w-20 items-center justify-center rounded-3xl bg-white text-4xl shadow-lg shadow-purple-100">
                   {step.icon}
@@ -178,14 +245,47 @@ export default function Home() {
         </div>
       </section>
 
+      <section id="faq" className="bg-white px-6 py-24 lg:px-10">
+        <div className="mx-auto max-w-4xl">
+          <div className="text-center">
+            <p className="text-sm font-bold uppercase tracking-[0.25em] text-[#9868d2]">
+              Frequently asked questions
+            </p>
+            <h2 className="mt-4 text-4xl font-extrabold tracking-tight">
+              Questions About Khushi Nama
+            </h2>
+            <p className="mx-auto mt-5 max-w-2xl leading-7 text-[#81788b]">
+              Find answers about creating, personalizing and sharing digital greetings.
+            </p>
+          </div>
+
+          <div className="mt-12 space-y-4">
+            {faqs.map((faq) => (
+              <details
+                key={faq.question}
+                className="group rounded-2xl border border-[#eee5f2] bg-[#fffdfd] p-6"
+              >
+                <summary className="cursor-pointer list-none font-bold text-[#51475f]">
+                  <span className="flex items-center justify-between gap-4">
+                    {faq.question}
+                    <span className="text-xl text-[#8651cc] transition group-open:rotate-45">+</span>
+                  </span>
+                </summary>
+                <p className="mt-4 leading-7 text-[#82798b]">{faq.answer}</p>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section className="px-6 pb-24 lg:px-10">
         <div className="mx-auto max-w-5xl rounded-[36px] bg-gradient-to-r from-[#7140c4] to-[#a16ad7] px-8 py-16 text-center text-white shadow-xl shadow-purple-200">
           <div className="text-4xl">💝</div>
           <h2 className="mt-5 text-3xl font-extrabold sm:text-4xl">
-            Ready to make someone smile?
+            Ready to Make Someone Smile?
           </h2>
           <p className="mx-auto mt-4 max-w-xl leading-7 text-purple-100">
-            Your next beautiful surprise is just a few clicks away.
+            Create a beautiful digital greeting card and send happiness to someone special.
           </p>
           <a
             href="/create"
