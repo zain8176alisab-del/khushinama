@@ -58,13 +58,22 @@ export const metadata: Metadata = {
     siteName: "KhushiNama",
     locale: "en_US",
     type: "website",
+    images: [
+      {
+        url: "https://khushinama.vercel.app/opengraph-image.png",
+        width: 1200,
+        height: 630,
+        alt: "KhushiNama - Every Celebration Deserves a Surprise",
+      },
+    ],
   },
 
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "KhushiNama | Digital Greeting Cards",
     description:
       "Create personalized greeting cards for every special occasion.",
+    images: ["https://khushinama.vercel.app/opengraph-image.png"],
   },
 
   verification: {
