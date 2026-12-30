@@ -15,31 +15,58 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://khushinama.vercel.app"),
+
   title: {
-    default: "Khushi Nama – Create Free Online Greeting Cards",
-    template: "%s | Khushi Nama",
+    default: "KhushiNama | Free Personalized Digital Greeting Cards",
+    template: "%s | KhushiNama",
   },
+
   description:
-    "Create personalized digital greeting cards for birthdays, anniversaries, Eid, weddings and special occasions. Add your own message, choose beautiful designs and share greetings online.",
-  applicationName: "Khushi Nama",
+    "Create beautiful personalized digital greeting cards for birthdays, weddings, Eid, anniversaries and special occasions. Customize your greeting and share happiness with everyone.",
+
+  applicationName: "KhushiNama",
+
   keywords: [
-    "Khushi Nama",
-    "online greeting cards",
-    "free digital greeting cards",
-    "birthday greeting cards",
-    "anniversary greetings",
-    "Eid greeting cards",
-    "personalized greetings",
-    "online wishes",
+    "KhushiNama",
+    "free online greeting cards",
+    "personalized digital greeting cards",
+    "birthday cards online",
+    "wedding greeting cards",
+    "Eid Mubarak cards",
+    "anniversary greeting cards",
+    "digital wishes",
+    "online celebration cards",
+    "custom greeting cards",
   ],
+
+  authors: [{ name: "KhushiNama" }],
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+    },
+  },
+
   openGraph: {
-    title: "Khushi Nama – Create Beautiful Digital Greetings",
+    title: "KhushiNama | Create Beautiful Digital Greetings",
     description:
-      "Create and share personalized digital greetings for every special occasion.",
+      "Make every celebration special with personalized digital greeting cards. Create, customize and share happiness online.",
     url: "https://khushinama.vercel.app",
-    siteName: "Khushi Nama",
+    siteName: "KhushiNama",
+    locale: "en_US",
     type: "website",
   },
+
+  twitter: {
+    card: "summary",
+    title: "KhushiNama | Digital Greeting Cards",
+    description:
+      "Create personalized greeting cards for every special occasion.",
+  },
+
   verification: {
     google: "mpkSpFQKT-mQ5l8PspRPfoS_Kz42wwQob8_fcIY3tNE",
   },
