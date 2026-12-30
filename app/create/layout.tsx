@@ -2,7 +2,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Create Free Online Greeting Cards | KhushiNama",
+  title: "Create Free Online Greeting Cards",
   description:
     "Create beautiful personalized digital greeting cards for birthdays, weddings, Eid, Ramadan, anniversaries and special occasions. Choose a design, add your own message and share a password-protected surprise.",
   keywords: [
